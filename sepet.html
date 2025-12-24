@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kumaş Dünyası | Sepetim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <div class="logo">KUMAŞ & DÜĞME</div>
+            <div class="arama-alani">
+                <input type="text" placeholder="Ürün ara...">
+                <button>ARA</button>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">ANASAYFA</a></li>
+                <li><a href="kategori.html">KUMAŞLAR</a></li>
+                <li><a href="kategori.html">DÜĞMELER</a></li>
+                <li><a href="sepet.html">SEPETİM</a></li>
+                <li><a href="giris.html">ÜYE GİRİŞİ</a></li>
+                <li><a href="kayit.html">ÜYE KAYITI</a></li>
+            </ul>
+        </nav>
+
+        <aside class="sol-panel">
+            <h3 class="sidebar-baslik">Alışveriş Adımları</h3>
+            <ul class="kategori-liste">
+                <li><a href="#" class="aktif-adim">1. Sepetim</a></li>
+                <li><a href="#">2. Adres Bilgileri</a></li>
+                <li><a href="#">3. Ödeme Seçenekleri</a></li>
+                <li><a href="#">4. Sipariş Onayı</a></li>
+            </ul>
+
+            <div class="filtre-kutu">
+                <h3 class="sidebar-baslik">Güvenli Alışveriş</h3>
+                <p class="iletisim-metni">
+                    Tüm kredi kartı işlemleriniz 256-bit SSL sertifikası ile korunmaktadır.
+                </p>
+                <div class="guvenlik-rozetleri">
+                    <span>🔒 SSL Korumalı</span>
+                </div>
+            </div>
+
+            <div class="uyelik-kutu">
+                <h4>Yardım mı lazım?</h4>
+                <p class="iletisim-metni">0212 555 55 55 numaralı hattan bize ulaşabilirsiniz.</p>
+            </div>
+            <br><br>
+              
+            <div class="firsat-kutu">
+                <h4>Sipariş Özeti</h4>
+                
+                <div class="ozet-satir">
+                    <span>Ara Toplam:</span>
+                    <span>1.570,00 TL</span>
+                </div>
+                
+                <div class="ozet-satir">
+                    <span>KDV (%10):</span>
+                    <span>157,00 TL</span>
+                </div>
+                
+                <div class="ozet-satir">
+                    <span>Kargo:</span>
+                    <span class="ucretsiz-kargo">Ücretsiz</span>
+                </div>
+
+                <div class="genel-toplam">
+                    <span>Toplam:</span>
+                    <br>
+                    <span class="fiyat-buyuk">1.727,00 TL</span>
+                </div>
+
+                <a href="#" class="odeme-yap-btn">Siparişi Tamamla »</a>
+            </div>
+
+            <div class="uyelik-kutu">
+                <h4>İndirim Kuponu</h4>
+                <input type="text" placeholder="Kupon Kodu" class="kupon-input">
+                <button class="kupon-btn">Uygula</button>
+            </div>
+
+        </aside>
+
+        <main class="icerik">
+            
+            <div class="breadcrumb">
+                <a href="index.html">Anasayfa</a> > <span class="aktif">Sepetim</span>
+            </div>
+
+            <h2 class="bolum-baslik">Sepetinizdeki Ürünler</h2>
+
+            <table class="sepet-tablosu">
+                <thead>
+                    <tr>
+                        <th>Ürün</th>
+                        <th>Birim Fiyat</th>
+                        <th>Adet / Metre</th>
+                        <th>Toplam</th>
+                        <th>İşlem</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="sepet-urun-bilgi">
+                                <img src="img/sarı-ipek-kumas.jpg" alt="Ürün" class="sepet-gorsel">
+                                <span>Saf Sarı İpek Kumaş</span>
+                            </div>
+                        </td>
+                        <td>450.00 TL</td>
+                        <td>
+                            <input type="number" value="3" class="adet-input"> m
+                        </td>
+                        <td class="ara-toplam">1.350,00 TL</td>
+                        <td><button class="sil-btn">X</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="sepet-urun-bilgi">
+                                <img src="img/vintage.jpg" alt="Ürün" class="sepet-gorsel">
+                                <span>Vintage Metal Düğme</span>
+                            </div>
+                        </td>
+                        <td>15.00 TL</td>
+                        <td>
+                            <input type="number" value="10" class="adet-input"> ad
+                        </td>
+                        <td class="ara-toplam">150,00 TL</td>
+                        <td><button class="sil-btn">X</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="sepet-urun-bilgi">
+                                <img src="img/fermuar.jpg" alt="Ürün" class="sepet-gorsel">
+                                <span>Gizli Fermuar Seti</span>
+                            </div>
+                        </td>
+                        <td>35.00 TL</td>
+                        <td>
+                            <input type="number" value="2" class="adet-input"> set
+                        </td>
+                        <td class="ara-toplam">70,00 TL</td>
+                        <td><button class="sil-btn">X</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="sepet-alt-panel">
+                <a href="kategori.html" class="alisveris-devam-btn">« Alışverişe Devam Et</a>
+                <button class="sepeti-guncelle-btn">Sepeti Güncelle</button>
+            </div>
+
+        </main>
+
+
+        <footer>
+            <div class="clearfix"></div>
+            <p>&copy; 2025 - Kumaş Dünyası Projesi</p>
+            <p class="footer-not">ögrenci no: "1256706012"</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
